@@ -1,0 +1,32 @@
+[
+  {
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "topic": "Coulomb's Law",
+    "question": "Two point charges of +2 µC and +3 µC are placed 10 cm apart in vacuum. The magnitude of the force between them is approximately:",
+    "options": { "A": "5.4 N", "B": "10.8 N", "C": "2.7 N", "D": "1.35 N" },
+    "answer": "A",
+    "solution": "F = k·q1·q2/r² = 9×10⁹ × (2×10⁻⁶ × 3×10⁻⁶) / (0.1)² = 5.4 N.",
+    "is_premium": false
+  },
+  {
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding",
+    "topic": "Hybridization",
+    "question": "The hybridization of the central atom in SF₆ is:",
+    "options": { "A": "sp³", "B": "sp³d", "C": "sp³d²", "D": "sp²" },
+    "answer": "C",
+    "solution": "SF₆ has 6 bond pairs around sulfur and no lone pairs, giving sp³d² hybridization (octahedral geometry).",
+    "is_premium": false
+  },
+  {
+    "subject": "Biology",
+    "chapter": "Cell Biology",
+    "topic": "Cell Organelles",
+    "question": "Which organelle is known as the 'powerhouse of the cell'?",
+    "options": { "A": "Ribosome", "B": "Mitochondria", "C": "Golgi body", "D": "Lysosome" },
+    "answer": "B",
+    "solution": "Mitochondria generate ATP via cellular respiration, hence the 'powerhouse of the cell'.",
+    "is_premium": false
+  }
+]
